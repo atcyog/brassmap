@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>http://localhost:35217/</loc>
+    <lastmod>2026-03-05T21:23:08+05:30</lastmod>
+  </url><url>
+    <loc>http://localhost:35217/products/brass-kuthu-vilakku/</loc>
+  </url><url>
+    <loc>http://localhost:35217/categories/</loc>
+  </url><url>
+    <loc>http://localhost:35217/tags/lamp/</loc>
+  </url><url>
+    <loc>http://localhost:35217/tags/pooja/</loc>
+  </url><url>
+    <loc>http://localhost:35217/products/</loc>
+  </url><url>
+    <loc>http://localhost:35217/tags/</loc>
+  </url><url>
+    <loc>http://localhost:35217/tags/temple/</loc>
+  </url>
+</urlset>

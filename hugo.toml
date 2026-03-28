@@ -1,0 +1,8 @@
+baseURL = "https://brassmap.com/"
+languageCode = "en-us"
+title = "BrassMap"
+
+theme = "ananke"
+
+[params]
+description = "The map of the brass world"

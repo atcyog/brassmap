@@ -1,0 +1,26 @@
+/* BrassMap colors */
+
+.bg-near-black {
+    background-color: #b8860b !important;   /* brass gold */
+}
+
+.bg-black {
+    background-color: #b8860b !important;
+}
+
+.bg-dark-red {
+    background-color: #c1121f !important;   /* temple red */
+}
+
+a {
+    color: #c1121f;
+}
+
+a:hover {
+    color: #8b0000;
+}
+
+button {
+    background-color: #c1121f;
+    color: white;
+}
